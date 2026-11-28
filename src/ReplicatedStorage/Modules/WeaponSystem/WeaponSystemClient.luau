@@ -1,4 +1,11 @@
 --!strict
+
+--Autor
+
+--Roblox: UltraWinterR
+--Discord: flyingpuferfish
+
+
 -- shotgun on the client, holding the right mouse button puts the weapon in the hand and plays the hold animation
 -- left click while aiming shoots and the server checks the hit
 -- while aiming every other player and bot in range gets a crosshair that turns red on the one you aim at
